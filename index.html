@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Edimburgo</title>
+  <meta name="description" content="Asistente del viaje a Glasgow y Edimburgo, 12 a 17 de diciembre de 2026">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Edimburgo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="apple.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <p class="t-eyebrow topbar-sub" id="topSub"></p>
+    <h1 class="t-large topbar-title" id="topTitle">Edimburgo</h1>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <nav class="tabbar glass" aria-label="Secciones">
+    <button data-tab="hoy" class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>Hoy</span></button>
+    <button data-tab="plan" class="tab"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Días</span></button>
+    <button data-tab="mapa" class="tab"><svg viewBox="0 0 24 24"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>Mapa</span></button>
+    <button data-tab="billetes" class="tab"><svg viewBox="0 0 24 24"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg><span>Reservas</span></button>
+    <button data-tab="pendientes" class="tab"><svg viewBox="0 0 24 24"><path d="M5 7l2 2 4-4M5 15l2 2 4-4M14 8h6M14 16h6"/></svg><span>Pendiente</span></button>
+    <button data-tab="ciudad" class="tab"><svg viewBox="0 0 24 24"><path d="M4 20V11l3-2V6h2v2l3-2 3 2V6h2v3l3 2v9M3 20h18M10 20v-4h4v4"/></svg><span>Ciudad</span></button>
+  </nav>
+
+  <div class="scrim" id="backdrop" hidden></div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" hidden></section>
+  <div class="pass" id="pass" role="dialog" aria-modal="true" aria-label="Billete" hidden></div>
+  <section class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Documento" hidden></section>
+  <div class="toast glass" id="toast" role="status" hidden></div>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

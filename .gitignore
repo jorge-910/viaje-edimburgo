@@ -1,0 +1,12 @@
+# Datos personales: nunca se suben
+billetes/
+alojamientos/
+VIAJE.md
+privado/
+viaje-privado.json
+*.pdf
+*.pkpass
+
+# Local
+.claude/
+.DS_Store
